@@ -1,0 +1,73 @@
+name: SampleProject2
+version: 2
+projectReferences: 
+resources: 
+  - name: .classpath
+    type: com.ibm.rational.test.lt.classpath
+    dependencies: 
+      - path: /SampleProject2/src
+        type: javaClasspath
+  - name: 'Compound Tests'
+    resources: 
+  - name: Datasets
+    resources: 
+  - name: Results
+    resources: 
+      - name: SampleTestScript2_1766555261990.stats
+        type: com.ibm.rational.test.lt.stats.session
+        properties: 
+          startTime: 1766555261990
+          tags: 
+          testId: A1F0E08BDC4264A0EAA2B03461393231
+          testName: SampleTestScript2
+        dependencies: 
+          - path: /SampleProject2/Results/SampleTestScript2_1766555261990.xmoebreport
+            type: statsSessionAsset
+          - path: /SampleProject2/Results/SampleTestScript2_1766555261990_orch!system.mstats
+            type: statsSessionStore
+          - path: /SampleProject2/Results/SampleTestScript2_1766555261990_orch!system.rstats
+            type: statsSessionStore
+          - path: /SampleProject2/Results/SampleTestScript2_1766555261990_perf!localhost.mstats
+            type: statsSessionStore
+          - path: /SampleProject2/Results/SampleTestScript2_1766555261990_perf!localhost.rstats
+            type: statsSessionStore
+          - path: /SampleProject2/Results/SampleTestScript2_1766555268370.executiondlr
+            type: statsSessionAsset
+          - path: /SampleProject2/SampleTestScript2.testsuite
+            type: statsSessionTest
+      - name: SampleTestScript2_1766555261990.xmoebreport
+      - name: SampleTestScript2_1766555261990_orch!system.mstats
+      - name: SampleTestScript2_1766555261990_orch!system.rstats
+        type: com.ibm.rational.test.lt.stats.raw
+      - name: SampleTestScript2_1766555261990_perf!localhost.mstats
+      - name: SampleTestScript2_1766555261990_perf!localhost.rstats
+        type: com.ibm.rational.test.lt.stats.raw
+      - name: SampleTestScript2_1766555268370.executiondlr
+  - name: SampleTestScript2.recdata
+  - name: SampleTestScript2.recsession
+    type: com.ibm.rational.test.lt.recsession
+    dependencies: 
+      - path: /SampleProject2/SampleTestScript2.recdata
+        type: recsessionRecdata
+  - name: SampleTestScript2.testsuite
+    type: com.ibm.rational.test.lt.test
+    version: 11.0.6.0
+    properties: 
+      features: 'com.ibm.rational.test.lt.feature.lt,com.ibm.rational.test.lt.feature.mobileweb'
+      type: com.ibm.rational.test.lt.lttest
+      uid: A1F0E08BDC4264A0EAA2B03461393231
+    dependencies: 
+      - path: /SampleProject2/SampleTestScript2.recsession
+        type: testRecsession
+      - path: /SampleProject2/pectran_com_b57.ma
+        type: test#moeb.applicationPackage
+  - name: Tests
+    resources: 
+  - name: pectran_com_b57.ma
+    type: moeb.applicationPackage
+  - name: src
+    resources: 
+      - name: test
+        resources: 
+          - name: SampleTestScript2_Test_A1F0E08BDC4264A0EAA2B03461393231.java
+            type: com.ibm.rational.test.lt.generatedCode
